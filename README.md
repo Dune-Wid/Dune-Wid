@@ -1,4 +1,4 @@
-# Hi there, I'm W.P.D.I Sandaruwan (Duneth) 👋
+# Hi there, I'm Duneth Widanapathirana 👋
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-duneth.me-00b4b6?style=for-the-badge&logo=website)](https://duneth.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/duneth-widanapathirana-634a27299)
