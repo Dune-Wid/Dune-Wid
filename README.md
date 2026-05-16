@@ -1,7 +1,7 @@
 # Hi there, I'm Duneth Widanapathirana 👋
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-duneth.me-00b4b6?style=for-the-badge&logo=website)](https://duneth.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/duneth-widanapathirana-634a27299)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/duneth-widanapathirana-634a27299/)
 
 I am an IT professional and undergraduate pursuing a BSc (Hons) in Computer Networking from the University of Bedfordshire (SLIIT CITY UNI). I am passionate about bridging the gap between infrastructure and software, focusing on network automation, cybersecurity, and full-stack web development.
 
