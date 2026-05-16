@@ -22,8 +22,5 @@ I also maintain a strong foundation in application architecture, giving me a uni
 **Application Architecture (NetDevOps):**
 `React` | `Next.js` | `MongoDB` | `REST APIs`
 
-### ⚡ Beyond the Terminal
-When I am not configuring Cisco routers or writing automation scripts, you can find me working on my Nissan March K12, dialing in tones on my Boss GT-6 multi-effects processor, or organizing university music events.
-
 ---
 *Currently seeking internship opportunities in Network Engineering, Cybersecurity, or IT Infrastructure. Feel free to reach out via my portfolio contact form!*
